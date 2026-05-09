@@ -35,7 +35,7 @@ I am currently studying Computer Science at IUT d'Orsay (Université Paris-Sacla
 
 ## Live Website
 
-[Visit Portfolio](https://你的用户名.github.io)
+[Visit Portfolio](https://tianyihua.github.io/portfolio/)
 
 ---
 
